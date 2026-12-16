@@ -10,62 +10,59 @@
     {
       "quotes": [
         {
-          "dateCollected": "2026-12-16T04:18:56Z",
+          "dateCollected": "2026-12-15T10:21:20.721106Z",
           "deliveryEstimation": {
-            "duration": {
-              "min": "PT1S",
-              "max": "PT1S"
-            },
+            "duration": null,
             "providerGivesEstimate": true
           },
-          "fee": 2.24,
-          "isConsideredMidMarketRate": true,
-          "markup": 0.0,
-          "rate": 1921.56,
-          "receivedAmount": 572163.71,
+          "fee": 1.99,
+          "isConsideredMidMarketRate": false,
+          "markup": 3.0862042,
+          "rate": 1860.6673483234,
+          "receivedAmount": 554497.48,
           "sendAmount": null,
           "sourceCountry": "GB",
           "targetCountry": "NG"
         }
       ],
-      "alias": "wise",
-      "id": 39,
+      "alias": "western-union",
+      "id": 22,
       "logos": {
         "normal": {
-          "svgUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo.svg",
-          "pngUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo.png"
+          "svgUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union.svg",
+          "pngUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union.png"
         },
         "inverse": {
-          "svgUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo_inverse.svg",
-          "pngUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo_inverse.png"
-        },
-        "white": {
-          "svgUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo_white.svg",
-          "pngUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo_white.png"
-        },
-        "circle": {
-          "svgUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/wise-mark.svg",
+          "svgUrl": null,
           "pngUrl": null
         },
-        "altText": "Wise"
+        "white": {
+          "svgUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union--white.svg",
+          "pngUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union--white.png"
+        },
+        "circle": {
+          "svgUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union-mark.svg",
+          "pngUrl": null
+        },
+        "altText": "Western Union"
       },
-      "name": "Wise",
+      "name": "Western Union",
       "partner": false,
       "type": "moneyTransferProvider"
     },
     {
       "quotes": [
         {
-          "dateCollected": "2026-12-15T20:19:49.020209Z",
+          "dateCollected": "2026-12-16T05:08:19.507164Z",
           "deliveryEstimation": {
             "duration": null,
             "providerGivesEstimate": true
           },
           "fee": 1.49,
           "isConsideredMidMarketRate": false,
-          "markup": 7.95806498,
-          "rate": 1768.6778233443,
-          "receivedAmount": 527968.02,
+          "markup": 7.58635013,
+          "rate": 1774.2681465841,
+          "receivedAmount": 529636.78,
           "sendAmount": null,
           "sourceCountry": null,
           "targetCountry": "NG"
@@ -99,43 +96,46 @@
     {
       "quotes": [
         {
-          "dateCollected": "2026-12-15T10:21:20.721106Z",
+          "dateCollected": "2026-12-16T19:26:31Z",
           "deliveryEstimation": {
-            "duration": null,
+            "duration": {
+              "min": "PT1S",
+              "max": "PT1S"
+            },
             "providerGivesEstimate": true
           },
-          "fee": 1.99,
-          "isConsideredMidMarketRate": false,
-          "markup": 3.0862042,
-          "rate": 1862.2955000928,
-          "receivedAmount": 554982.68,
+          "fee": 2.24,
+          "isConsideredMidMarketRate": true,
+          "markup": 0.0,
+          "rate": 1919.17,
+          "receivedAmount": 571452.06,
           "sendAmount": null,
           "sourceCountry": "GB",
           "targetCountry": "NG"
         }
       ],
-      "alias": "western-union",
-      "id": 22,
+      "alias": "wise",
+      "id": 39,
       "logos": {
         "normal": {
-          "svgUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union.svg",
-          "pngUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union.png"
+          "svgUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo.svg",
+          "pngUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo.png"
         },
         "inverse": {
-          "svgUrl": null,
-          "pngUrl": null
+          "svgUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo_inverse.svg",
+          "pngUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo_inverse.png"
         },
         "white": {
-          "svgUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union--white.svg",
-          "pngUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union--white.png"
+          "svgUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo_white.svg",
+          "pngUrl": "https://wise.com/public-resources/assets/logos/wise-personal/logo_white.png"
         },
         "circle": {
-          "svgUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/western-union-mark.svg",
+          "svgUrl": "https://dq8dwmysp7hk1.cloudfront.net/logos/wise-mark.svg",
           "pngUrl": null
         },
-        "altText": "Western Union"
+        "altText": "Wise"
       },
-      "name": "Western Union",
+      "name": "Wise",
       "partner": false,
       "type": "moneyTransferProvider"
     }
